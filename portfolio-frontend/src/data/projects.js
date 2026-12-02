@@ -5,8 +5,17 @@ import calculatorImg from "../assets/calculator.webp";
 import netflixImg from "../assets/netflix.webp";
 import youtubeImg from "../assets/youtube.webp";
 import weatherImg from "../assets/weatherapp.webp"
+import SACRMSImg from "../assets/SAC-RMS.webp"
 
 const projects = [
+   {
+    img: SACRMSImg,
+    tags: ["MERN", "Full Stack"],
+    title: "SAC-RMS",
+    desc: "A full-stack Student Activity and Campus Resource Management System built using the MERN stack. It streamlines campus activity management, resource coordination, and administrative workflows through a centralized web platform.",
+    live: "https://sacrms.vercel.app/",
+    github: "https://github.com/pandey-9267/SACRMS",
+  },
   {
     img: taskmanagerImg,
     tags: ["MERN", "Full Stack"],
