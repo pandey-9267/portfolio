@@ -13,7 +13,7 @@ const codingProfiles = [
     icon: SiLeetcode,
     color: "#FFA116",
     title: "LeetCode",
-    description: "2+ Problems solved • DSA practice • Java",
+    description: "50+ Problems solved • DSA practice • Java",
     link: "https://leetcode.com/u/pandey-9267/",
   },
   {
